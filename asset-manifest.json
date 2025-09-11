@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/ems-project/static/css/main.3d76b0fe.css",
+    "main.js": "/ems-project/static/js/main.a2ac5d9a.js",
+    "static/js/453.0a9def52.chunk.js": "/ems-project/static/js/453.0a9def52.chunk.js",
+    "static/media/fa-solid-900.woff2": "/ems-project/static/media/fa-solid-900.0ae4e6254fc19607c79e.woff2",
+    "static/media/fa-brands-400.woff2": "/ems-project/static/media/fa-brands-400.e7461d69dbbff1310a5c.woff2",
+    "static/media/fa-regular-400.woff2": "/ems-project/static/media/fa-regular-400.1f38a564cd9eae27ebc3.woff2",
+    "static/media/fa-v4compatibility.woff2": "/ems-project/static/media/fa-v4compatibility.661bd6b7245d5205d3e1.woff2",
+    "index.html": "/ems-project/index.html",
+    "main.3d76b0fe.css.map": "/ems-project/static/css/main.3d76b0fe.css.map",
+    "main.a2ac5d9a.js.map": "/ems-project/static/js/main.a2ac5d9a.js.map",
+    "453.0a9def52.chunk.js.map": "/ems-project/static/js/453.0a9def52.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3d76b0fe.css",
+    "static/js/main.a2ac5d9a.js"
+  ]
+}
