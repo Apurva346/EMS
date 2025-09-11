@@ -1,0 +1,44 @@
+name: Deploy React App to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main  # Trigger deploy on push to main branch
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Checkout repository
+      - name: Checkout repository
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      # 2. Setup Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '16'
+
+      # 3. Install dependencies (inside ems folder)
+      - name: Install dependencies
+        run: npm install
+        working-directory: ./ems
+
+      # 4. Build React app (inside ems folder)
+      - name: Build project
+        run: npm run build
+        working-directory: ./ems
+
+      # 5. Deploy to GitHub Pages
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./ems/build
+          destination_branch: gh-pages
+          commit_message: "Deploy React App to GitHub Pages"
+          user_name: "Apurva346"
+          user_email: "apurvajibhakate@346gmail.com"
